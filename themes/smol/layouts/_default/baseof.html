@@ -32,9 +32,8 @@
 	{{ with .OutputFormats.Get "RSS" -}}
 		{{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .RelPermalink $.Site.Title | safeHTML }}
 	{{- end }}
-	{{ $script := resources.Get "scripts/um-script.js" }}
 	{{ if hugo.IsProduction }}
-		<script defer src="{{ $script.RelPermalink }}" data-website-id="a9e741c4-11a3-4b0e-9375-9339a9e79602"></script>
+		<script defer src="https://stats.cnsld.cc/script.js" data-website-id="8141cc7d-5e84-4c72-bcb7-ba0c5bc70328"></script>
 	{{ end }}
 </head>
 <body>
